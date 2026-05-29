@@ -1,0 +1,5 @@
+node_modules/
+.sandbox/env.json
+.sandbox/remote.log
+.dockerignore
+.claude/settings.local.json
